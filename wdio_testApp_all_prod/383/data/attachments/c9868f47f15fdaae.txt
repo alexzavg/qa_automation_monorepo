@@ -1,0 +1,118 @@
+.........Console Logs.........
+
+2026-12-03T11:05:32.828Z INFO webdriver: BIDI COMMAND browsingContext.navigate {"context":"D0AA22DE41F99240FF0130E4F1C1AC67","url":"https://the-internet.herokuapp.com/login","wait":"complete"}
+2026-12-03T11:05:33.840Z INFO webdriver: BIDI RESULT {"id":10,"result":{"navigation":"8bc25b2a-ae7f-4f00-82e2-ca9c05bc01b9","url":"https://the-internet.herokuapp.com/login"},"type":"success"}
+2026-12-03T11:05:33.843Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"#username"},"context":"D0AA22DE41F99240FF0130E4F1C1AC67"}
+2026-12-03T11:05:33.852Z INFO webdriver: BIDI RESULT {"id":11,"result":{"nodes":[{"sharedId":"f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.3","type":"node","value":{"attributes":{"id":"username","name":"username","type":"text"},"childNodeCount":0,"localName":"input","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":{"sharedId":"f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.11","type":"node","value":{"childNodeCount":1,"mode":"closed","nodeType":11}}}}]},"type":"success"}
+2026-12-03T11:05:33.860Z INFO webdriver: COMMAND elementClear("f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.3")
+2026-12-03T11:05:33.860Z INFO webdriver: [POST] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/element/f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.3/clear
+2026-12-03T11:05:33.942Z INFO webdriver: RESULT null
+2026-12-03T11:05:33.943Z INFO webdriver: COMMAND getWindowHandle()
+2026-12-03T11:05:33.944Z INFO webdriver: [GET] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/window
+2026-12-03T11:05:33.945Z INFO webdriver: COMMAND elementSendKeys("f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.3", "tomsmith")
+2026-12-03T11:05:33.946Z INFO webdriver: [POST] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/element/f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.3/value
+2026-12-03T11:05:33.946Z INFO webdriver: DATA { text: 'tomsmith' }
+2026-12-03T11:05:33.951Z INFO webdriver: RESULT D0AA22DE41F99240FF0130E4F1C1AC67
+2026-12-03T11:05:33.952Z INFO webdriver: BIDI COMMAND browsingContext.captureScreenshot {"context":"D0AA22DE41F99240FF0130E4F1C1AC67","origin":"viewport","format":{"type":"image/png"}}
+2026-12-03T11:05:34.335Z INFO webdriver: RESULT null
+2026-12-03T11:05:34.335Z INFO webdriver: COMMAND getWindowHandle()
+2026-12-03T11:05:34.335Z INFO webdriver: [GET] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/window
+2026-12-03T11:05:34.337Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"#password"},"context":"D0AA22DE41F99240FF0130E4F1C1AC67"}
+2026-12-03T11:05:34.339Z INFO webdriver: RESULT D0AA22DE41F99240FF0130E4F1C1AC67
+2026-12-03T11:05:34.339Z INFO webdriver: BIDI COMMAND browsingContext.captureScreenshot {"context":"D0AA22DE41F99240FF0130E4F1C1AC67","origin":"viewport","format":{"type":"image/png"}}
+2026-12-03T11:05:34.394Z INFO webdriver: BIDI RESULT {"id":13,"result":{"nodes":[{"sharedId":"f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.4","type":"node","value":{"attributes":{"id":"password","name":"password","type":"password"},"childNodeCount":0,"localName":"input","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":{"sharedId":"f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.13","type":"node","value":{"childNodeCount":1,"mode":"closed","nodeType":11}}}}]},"type":"success"}
+2026-12-03T11:05:34.399Z INFO webdriver: COMMAND elementClear("f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.4")
+2026-12-03T11:05:34.400Z INFO webdriver: [POST] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/element/f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.4/clear
+2026-12-03T11:05:34.421Z INFO webdriver: RESULT null
+2026-12-03T11:05:34.421Z INFO webdriver: COMMAND getWindowHandle()
+2026-12-03T11:05:34.421Z INFO webdriver: [GET] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/window
+2026-12-03T11:05:34.422Z INFO webdriver: COMMAND elementSendKeys("f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.4", "SuperSecretPassword!")
+2026-12-03T11:05:34.422Z INFO webdriver: [POST] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/element/f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.4/value
+2026-12-03T11:05:34.423Z INFO webdriver: DATA { text: 'SuperSecretPassword!' }
+2026-12-03T11:05:34.426Z INFO webdriver: RESULT D0AA22DE41F99240FF0130E4F1C1AC67
+2026-12-03T11:05:34.426Z INFO webdriver: BIDI COMMAND browsingContext.captureScreenshot {"context":"D0AA22DE41F99240FF0130E4F1C1AC67","origin":"viewport","format":{"type":"image/png"}}
+2026-12-03T11:05:34.544Z INFO webdriver: BIDI RESULT {"data":"Base64 string [55452 chars]"}
+2026-12-03T11:05:34.548Z INFO webdriver: BIDI RESULT {"data":"Base64 string [55452 chars]"}
+2026-12-03T11:05:34.582Z INFO webdriver: RESULT null
+2026-12-03T11:05:34.582Z INFO webdriver: COMMAND getWindowHandle()
+2026-12-03T11:05:34.583Z INFO webdriver: [GET] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/window
+2026-12-03T11:05:34.584Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"button[type=\"submit\"]"},"context":"D0AA22DE41F99240FF0130E4F1C1AC67"}
+2026-12-03T11:05:34.586Z INFO webdriver: RESULT D0AA22DE41F99240FF0130E4F1C1AC67
+2026-12-03T11:05:34.586Z INFO webdriver: BIDI COMMAND browsingContext.captureScreenshot {"context":"D0AA22DE41F99240FF0130E4F1C1AC67","origin":"viewport","format":{"type":"image/png"}}
+2026-12-03T11:05:34.588Z INFO webdriver: BIDI RESULT {"id":16,"result":{"nodes":[{"sharedId":"f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.5","type":"node","value":{"attributes":{"class":"radius","type":"submit"},"childNodeCount":1,"localName":"button","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-12-03T11:05:34.592Z INFO webdriver: COMMAND elementClick("f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.5")
+2026-12-03T11:05:34.592Z INFO webdriver: [POST] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/element/f.D0AA22DE41F99240FF0130E4F1C1AC67.d.2156FB8F7BFE779DD5384A6752F1DE53.e.5/click
+2026-12-03T11:05:34.673Z INFO webdriver: BIDI RESULT {"data":"Base64 string [56156 chars]"}
+2026-12-03T11:05:34.683Z INFO webdriver: BIDI RESULT {"data":"Base64 string [56156 chars]"}
+2026-12-03T11:05:34.955Z INFO webdriver: RESULT null
+2026-12-03T11:05:34.956Z INFO webdriver: COMMAND getWindowHandle()
+2026-12-03T11:05:34.956Z INFO webdriver: [GET] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/window
+2026-12-03T11:05:34.958Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"#flash"},"context":"D0AA22DE41F99240FF0130E4F1C1AC67"}
+2026-12-03T11:05:34.960Z INFO webdriver: RESULT D0AA22DE41F99240FF0130E4F1C1AC67
+2026-12-03T11:05:34.960Z INFO webdriver: BIDI COMMAND browsingContext.captureScreenshot {"context":"D0AA22DE41F99240FF0130E4F1C1AC67","origin":"viewport","format":{"type":"image/png"}}
+2026-12-03T11:05:34.963Z INFO webdriver: BIDI RESULT {"id":18,"result":{"nodes":[{"sharedId":"f.D0AA22DE41F99240FF0130E4F1C1AC67.d.D5E579FC4E1E4DEA5E02ADF7DD0D9BCB.e.19","type":"node","value":{"attributes":{"class":"flash success","data-alert":"","id":"flash"},"childNodeCount":3,"localName":"div","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-12-03T11:05:34.968Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"#flash"},"context":"D0AA22DE41F99240FF0130E4F1C1AC67"}
+2026-12-03T11:05:34.972Z INFO webdriver: BIDI RESULT {"id":20,"result":{"nodes":[{"sharedId":"f.D0AA22DE41F99240FF0130E4F1C1AC67.d.D5E579FC4E1E4DEA5E02ADF7DD0D9BCB.e.19","type":"node","value":{"attributes":{"class":"flash success","data-alert":"","id":"flash"},"childNodeCount":3,"localName":"div","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-12-03T11:05:34.980Z INFO webdriver: BIDI COMMAND browsingContext.locateNodes {"locator":{"type":"css","value":"#flash"},"context":"D0AA22DE41F99240FF0130E4F1C1AC67"}
+2026-12-03T11:05:34.983Z INFO webdriver: BIDI RESULT {"id":21,"result":{"nodes":[{"sharedId":"f.D0AA22DE41F99240FF0130E4F1C1AC67.d.D5E579FC4E1E4DEA5E02ADF7DD0D9BCB.e.19","type":"node","value":{"attributes":{"class":"flash success","data-alert":"","id":"flash"},"childNodeCount":3,"localName":"div","namespaceURI":"http://www.w3.org/1999/xhtml","nodeType":1,"shadowRoot":null}}]},"type":"success"}
+2026-12-03T11:05:34.986Z INFO webdriver: COMMAND getElementText("f.D0AA22DE41F99240FF0130E4F1C1AC67.d.D5E579FC4E1E4DEA5E02ADF7DD0D9BCB.e.19")
+2026-12-03T11:05:34.986Z INFO webdriver: [GET] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/element/f.D0AA22DE41F99240FF0130E4F1C1AC67.d.D5E579FC4E1E4DEA5E02ADF7DD0D9BCB.e.19/text
+2026-12-03T11:05:34.997Z INFO webdriver: RESULT You logged into a secure area!
+×
+2026-12-03T11:05:35.019Z INFO webdriver: COMMAND takeScreenshot()
+2026-12-03T11:05:35.020Z INFO webdriver: [GET] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/screenshot
+2026-12-03T11:05:35.031Z INFO webdriver: BIDI RESULT {"data":"Base64 string [39512 chars]"}
+2026-12-03T11:05:35.059Z INFO webdriver: RESULT iVBORw0KGgoAAAANSUhEUgAAAyAAAAHJCAIAAADyxspcAAAQAElEQVR4nOzdB...
+2026-12-03T11:05:35.060Z INFO webdriver: COMMAND getLogs("browser")
+2026-12-03T11:05:35.060Z INFO webdriver: [POST] http://localhost:45777/session/c7394de7e4ec91c1d4fe5820d74c42f5/se/log
+2026-12-03T11:05:35.060Z INFO webdriver: DATA { type: 'browser' }
+2026-12-03T11:05:35.063Z INFO webdriver: RESULT [
+  {
+    level: 'INFO',
+    message: 'console-api 1161:238 "Launching Mapper instance with selfTargetId:" "72BD3057CCF6621926ACCD5AB7B7238D"',
+    source: 'console-api',
+    timestamp: 1796295932375
+  },
+  {
+    level: 'DEBUG',
+    message: 'https://the-internet.herokuapp.com/login - [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o',
+    source: 'recommendation',
+    timestamp: 1796295933802
+  },
+  {
+    level: 'SEVERE',
+    message: 'https://298279967.log.optimizely.com/event?a=298279967&d=298279967&y=false&n=https%3A%2F%2Fthe-internet.herokuapp.com%2Flogin&u=oeu1796295933592r0.7996020794546865&wxhr=true&t=1796295933595&f=298349752,318188263 - Failed to load resource: net::ERR_NAME_NOT_RESOLVED',
+    source: 'network',
+    timestamp: 1796295933802
+  },
+  {
+    level: 'SEVERE',
+    message: 'https://the-internet.herokuapp.com/favicon.ico - Failed to load resource: the server responded with a status of 404 ()',
+    source: 'network',
+    timestamp: 1796295933887
+  },
+  {
+    level: 'SEVERE',
+    message: 'https://298279967.log.optimizely.com/event?a=298279967&d=298279967&y=false&n=engagement&g=298283957&u=oeu1796295933592r0.7996020794546865&wxhr=true&t=1796295934650&f=298349752,318188263 - Failed to load resource: net::ERR_NAME_NOT_RESOLVED',
+    source: 'network',
+    timestamp: 1796295934763
+  },
+  {
+    level: 'SEVERE',
+    message: 'https://298279967.log.optimizely.com/event?a=298279967&d=298279967&y=false&n=engagement&g=298283957&u=oeu1796295933592r0.7996020794546865&wxhr=true&t=1796295934650&f=298349752,318188263 - Failed to load resource: net::ERR_NAME_NOT_RESOLVED',
+    source: 'network',
+    timestamp: 1796295934952
+  },
+  {
+    level: 'SEVERE',
+    message: 'https://298279967.log.optimizely.com/event?a=298279967&d=298279967&y=false&n=https%3A%2F%2Fthe-internet.herokuapp.com%2Flogin&u=oeu1796295933592r0.7996020794546865&wxhr=true&t=1796295933595&f=298349752,318188263 - Failed to load resource: net::ERR_NAME_NOT_RESOLVED',
+    source: 'network',
+    timestamp: 1796295934952
+  },
+  {
+    level: 'SEVERE',
+    message: 'https://298279967.log.optimizely.com/event?a=298279967&d=298279967&y=false&n=https%3A%2F%2Fthe-internet.herokuapp.com%2Fsecure&u=oeu1796295933592r0.7996020794546865&wxhr=true&t=1796295934833&f=298349752,318188263 - Failed to load resource: net::ERR_NAME_NOT_RESOLVED',
+    source: 'network',
+    timestamp: 1796295934952
+  }
+]
