@@ -1,0 +1,1 @@
+{"bd32704f8d57faad14f21be17b0420e9.1adb4ecbeca2e487b7efbb5213fae8b8":{"statistic":{"failed":1,"broken":0,"skipped":0,"passed":0,"unknown":0,"total":1},"items":[{"uid":"59cc2f875219eaf8","status":"failed","statusDetails":"expect(received).toBe(expected) // Object.is equality\n\nExpected: false\nReceived: true","time":{"start":1797040915697,"stop":1797040916465,"duration":768}}]}}
